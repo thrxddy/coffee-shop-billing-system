@@ -141,18 +141,3 @@ This project demonstrates:
 - Billing system implementation
 - CRUD operations in Python
 
-## 🤝 Contributing
-
-Contributions are welcome. Feel free to fork the repository and submit pull requests.
-
-## 📜 License
-
-This project is licensed under the MIT License.
-
-## 👨‍💻 Author
-
-**Your Name**
-
-GitHub: https://github.com/your-username
-
-⭐ If you found this project useful, please give it a star!
